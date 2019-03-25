@@ -28,6 +28,14 @@ o około 20%, przyspieszenie zaczyna być widoczne dla
 problemów mających 10 procesów, dla mniejszych problemów
 czasy są takie same
 
+**Neh z modyfikacją** <br>
+Modyfikacja polegająca na usuwaniu procesu, którego usunięcie 
+spowoduje najwięszką zmianę C_max i ponowne wstawienie go pozwala
+zredukować całkowity czas wykonywania zadań.
+
+Dla przykładu 100 procesów standardowy algorytm Neh zwraca C_max 6632, 
+a Neh z modyfikacją 6479
+
 **Porównanie czasów** <br>
 
 Czasy podawane w nanosekundach. Wykorzystano przykłady 
@@ -43,4 +51,3 @@ Wszystkie algorytmy uzyskały taki sam czas C_max
 |        10        |      1.3e10      |    0    | 1e6 |        1e6        |
 |        20        |       inf        |    0    | 7e6 |        6e6        |
 |        100       |       inf        |   1e6   | 6e8 |        5e8        |
-
